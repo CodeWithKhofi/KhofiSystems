@@ -1,6 +1,6 @@
 # KhofiSystems
 
-A hands-on engineering lab for developing the problem-solving, system-design, and hardware skills needed to build reliable software-connected systems.
+My engineering notebook for algorithms, system design, and embedded IoT experiments alongside my Python/Django backend work.
 
 This repository brings together three areas that complement my Python/Django backend work:
 
@@ -70,9 +70,7 @@ This is an evolving engineering notebook. A directory or planned topic is not ev
 
 Security experiments should be conducted only on systems and devices I own or have explicit permission to test. Never commit credentials, private keys, device secrets, or sensitive production data.
 
-## Guiding principle
 
-**Understand the problem. Design the system. Build the solution. Test the assumptions. Document the trade-offs.**
 
 ---
 
